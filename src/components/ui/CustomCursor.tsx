@@ -13,14 +13,6 @@ export const CustomCursor: React.FC = () => {
       setPosition({ x: e.clientX, y: e.clientY });
     };
 
-    const handleMouseEnter = () => {
-      setIsHovering(true);
-    };
-
-    const handleMouseLeave = () => {
-      setIsHovering(false);
-    };
-
     // Track hover on interactive elements
     const handleElementHover = (e: MouseEvent) => {
       const target = e.target as HTMLElement;

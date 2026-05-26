@@ -4,7 +4,6 @@ import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import { GlowButton } from '@/components/ui/GlowButton';
-import { AnimatedText } from '@/components/ui/AnimatedText';
 
 export const Hero: React.FC = () => {
   const [isVisible, setIsVisible] = useState(false);

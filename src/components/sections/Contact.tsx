@@ -3,7 +3,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send, Github, Linkedin, Twitter, Mail } from 'lucide-react';
-import { GlowButton } from '@/components/ui/GlowButton';
 
 export const Contact: React.FC = () => {
   const [formState, setFormState] = useState({
@@ -32,8 +31,6 @@ export const Contact: React.FC = () => {
         },
         body: JSON.stringify(formState),
       });
-
-      const data = await response.json();
 
       if (response.ok) {
         setSubmitStatus('success');
@@ -289,7 +286,7 @@ export const Contact: React.FC = () => {
               }`}
             >
               {submitStatus === 'success'
-                ? 'Thanks for reaching out! I'll get back to you soon.'
+                ? "Thanks for reaching out! I'll get back to you soon."
                 : submitStatus === 'error'
                   ? 'Something went wrong. Please try again.'
                   : ''}

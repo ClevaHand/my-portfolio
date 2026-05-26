@@ -4,10 +4,7 @@ import { useEffect } from 'react';
 
 declare global {
   interface Window {
-    gtag?: {
-      config?: (id: string, options: any) => void;
-      event?: (action: string, options: any) => void;
-    };
+    gtag?: (...args: any[]) => void;
   }
 }
 

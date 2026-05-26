@@ -15,15 +15,6 @@ export const Skills: React.FC = () => {
     tools: ['Git', 'VS Code', 'Webpack', 'Figma', 'Postman', 'Jira', 'Docker Compose'],
   };
 
-  const categoryColors: Record<string, string> = {
-    languages: 'cyan-glow',
-    frameworks: 'accent-secondary',
-    cloudDevOps: 'cyan-glow',
-    gameDev: 'accent-secondary',
-    databases: 'cyan-glow',
-    tools: 'accent-secondary',
-  };
-
   const categoryLabels = {
     languages: 'Languages',
     frameworks: 'Frameworks & Libraries',

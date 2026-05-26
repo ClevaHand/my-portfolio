@@ -170,7 +170,7 @@ body::before {
   }
 
   .project-card {
-    @apply glass rounded-xl p-6 hover:shadow-glow-lg transition-smooth hover:border-cyan-glow/50 group;
+    @apply glass rounded-xl p-6 hover:shadow-glow-lg transition-smooth hover:border-cyan-glow/50;
   }
 
   .blur-in {
