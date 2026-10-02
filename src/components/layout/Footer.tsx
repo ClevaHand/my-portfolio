@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Twitter, Mail, ArrowUp } from 'lucide-react';
+import { Github, Linkedin, X, Mail, ArrowUp } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
@@ -23,13 +23,13 @@ export const Footer: React.FC = () => {
       label: 'LinkedIn',
     },
     {
-      icon: Twitter,
-      href: 'https://twitter.com',
-      label: 'Twitter',
+      icon: X,
+      href: 'https://x.com/joseph_fri13046',
+      label: 'X',
     },
     {
       icon: Mail,
-      href: 'mailto:joseph@example.com',
+      href: 'mailto:iamstonz@gmail.com',
       label: 'Email',
     },
   ];
