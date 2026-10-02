@@ -50,10 +50,10 @@ export const Contact: React.FC = () => {
   };
 
   const socialLinks = [
-    { icon: Github, href: 'https://github.com', label: 'GitHub', color: 'hover:text-white' },
-    { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn', color: 'hover:text-blue-400' },
-    { icon: Twitter, href: 'https://twitter.com', label: 'Twitter', color: 'hover:text-blue-300' },
-    { icon: Mail, href: 'mailto:joseph@example.com', label: 'Email', color: 'hover:text-cyan-glow' },
+    { icon: Github, href: 'https://github.com/ClevaHand', label: 'GitHub', color: 'hover:text-white' },
+    { icon: Linkedin, href: 'www.linkedin.com/in/joseph-otokpa', label: 'LinkedIn', color: 'hover:text-blue-400' },
+    { icon: X, href: 'https://x.com/joseph_fri13046', label: 'X', color: 'hover:text-blue-300' },
+    { icon: Mail, href: 'mailto:iamstonz@gmail.com', label: 'Email', color: 'hover:text-cyan-glow' },
   ];
 
   return (
