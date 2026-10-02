@@ -14,7 +14,7 @@ export const Footer: React.FC = () => {
   const socialLinks = [
     {
       icon: Github,
-      href: 'https://github.com',
+      href: 'https://github.com/ClevaHand',
       label: 'GitHub',
     },
     {
