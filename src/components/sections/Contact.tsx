@@ -143,10 +143,10 @@ export const Contact: React.FC = () => {
             <div>
               <p className="text-dark-400 text-sm mb-1">Email</p>
               <a
-                href="mailto:joseph@example.com"
+                href="mailto:iamstonz@gmail.com"
                 className="text-cyan-glow hover:text-cyan-bright transition-colors font-mono text-sm"
               >
-                joseph@example.com
+                iamstonz@gmail.com
               </a>
             </div>
             <div>

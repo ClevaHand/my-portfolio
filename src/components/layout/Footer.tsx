@@ -19,7 +19,7 @@ export const Footer: React.FC = () => {
     },
     {
       icon: Linkedin,
-      href: 'www.linkedin.com/in/joseph-otokpa',
+      href: 'https://www.linkedin.com/in/joseph-otokpa',
       label: 'LinkedIn',
     },
     {
