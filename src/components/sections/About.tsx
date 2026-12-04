@@ -6,10 +6,10 @@ import { SectionHeader } from '@/components/ui/SectionHeader';
 
 export const About: React.FC = () => {
   const stats = [
-    { label: 'Years Experience', value: '2+' },
-    { label: 'Projects Shipped', value: '10+' },
-    { label: 'Tech Stacks', value: '10+' },
-    { label: 'Domains Mastered', value: '3' },
+    { label: 'Years Experience', value: '1+' },
+    { label: 'Projects Shipped', value: '2+' },
+    { label: 'Tech Stacks', value: '5+' },
+    { label: 'Domains Understood', value: '3' },
   ];
 
   return (
