@@ -8,27 +8,27 @@ import { ProjectCard } from '@/components/ui/ProjectCard';
 export const Projects: React.FC = () => {
   const projects = [
     {
-      title: 'SwiftShip',
+      title: 'Pension360',
       description:
-        'Enterprise-grade microservices platform for real-time logistics optimization. Handles 10,000+ concurrent shipment requests with sub-100ms latency.',
-      technologies: ['Go', 'gRPC', 'Docker', 'PostgreSQL', 'Redis', 'Kubernetes'],
-      link: 'https://swiftship.dev',
+        'A modern retirement experience platform for Nigeria — planning, verification, support and voluntary contributions in one place.',
+      technologies: ['CSS', 'JavaScript', 'TypeScript', 'HTML'],
+      link: 'https://pension360.dev',
       github: 'https://github.com',
     },
     {
-      title: 'NexaLearn',
+      title: 'Student Task Manager',
       description:
         'Cross-platform e-learning application serving 50,000+ active learners. Features real-time progress tracking, interactive quizzes, and adaptive learning paths.',
-      technologies: ['React Native', 'Node.js', 'MongoDB', 'Firebase', 'TypeScript'],
-      link: 'https://nexalearn.app',
+      technologies: ['Python', 'CSS', 'HTML'],
+      link: 'https://studenttaskmanager.app',
       github: 'https://github.com',
     },
     {
-      title: 'Voidscape',
+      title: 'Free Flow',
       description:
-        'Immersive 3D indie game featuring procedurally generated environments. Won "Best Indie Game" at Virtual Game Festival 2024.',
-      technologies: ['Unity', 'C#', 'Blender', 'Wwise', 'ProBuilder'],
-      link: 'https://voidscape.itch.io',
+        'Immersive 3D indie game featuring procedurally generated environments.',
+      technologies: ['Godot', 'Python', 'Blender'],
+      link: 'https://freeflow.itch.io',
       github: 'https://github.com',
     },
     {
