@@ -7,27 +7,27 @@ import { SectionHeader } from '@/components/ui/SectionHeader';
 export const Experience: React.FC = () => {
   const experiences = [
     {
-      title: 'Senior Full-Stack Developer',
-      company: 'CloudScale Technologies',
-      date: '2023 – Present',
+      title: 'Full-Stack Developer',
+      company: 'Arete Cloud Pixel',
+      date: '2026 – Present',
       points: [
-        'Architected microservices infrastructure handling 50M+ monthly requests across Go, Node.js, and Python services',
-        'Led team of 5 engineers in designing cloud-native solutions on AWS, reducing infrastructure costs by 40%',
+        'Architected microservices infrastructure across Python, JavaScript services',
+        'A part of 5 engineers in designing cloud-native solutions on AWS, reducing infrastructure costs by 40%',
       ],
     },
     {
       title: 'Full-Stack Developer',
       company: 'DigitalForge Studios',
-      date: '2021 – 2023',
+      date: '2026 – 2026',
       points: [
-        'Built and deployed 15+ production applications using React, Next.js, and Node.js for 100+ enterprise clients',
-        'Implemented CI/CD pipelines and Kubernetes deployments, reducing deployment time from 2 hours to 10 minutes',
+        'Built and deployed 1+ production applications using React, Next.js, and Node.js for 5+ enterprise clients',
+        'Implemented CI/CD pipelines and Kubernetes deployments, reducing deployment time by 80%',
       ],
     },
     {
       title: 'Junior Developer',
-      company: 'StartupXYZ',
-      date: '2020 – 2021',
+      company: 'ScholarTech Solutions',
+      date: '2026 – 2026',
       points: [
         'Developed mobile applications with React Native, reaching 50,000+ downloads on iOS and Android',
         'Contributed to backend services using Python Django and PostgreSQL with focus on database optimization',
@@ -35,10 +35,10 @@ export const Experience: React.FC = () => {
     },
     {
       title: 'Junior Game Developer',
-      company: 'Indie Game Collective',
-      date: '2019 – 2020',
+      company: 'Genesis Game',
+      date: '2026 – 2026',
       points: [
-        'Developed game mechanics and systems in Unity, shipped 3 indie titles to itch.io and Steam',
+        'Developed game mechanics and systems in Godot',
         'Optimized game performance achieving 60 FPS on mid-range devices through profiling and rendering optimization',
       ],
     },
@@ -95,9 +95,8 @@ export const Experience: React.FC = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className={`grid grid-cols-1 md:grid-cols-2 gap-8 mb-12 relative ${
-              idx % 2 === 0 ? '' : 'md:flex-row-reverse'
-            }`}
+            className={`grid grid-cols-1 md:grid-cols-2 gap-8 mb-12 relative ${idx % 2 === 0 ? '' : 'md:flex-row-reverse'
+              }`}
           >
             {/* Timeline dot */}
             <motion.div

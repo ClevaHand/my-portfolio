@@ -101,8 +101,7 @@ joseph-otokpa-portfolio/
 │  └──────────────┘ └──────────────┘
 │
 ├─ EXPERIENCE SECTION
-│  ●─────── Senior Full-Stack Developer
-│  │        CloudScale Technologies
+│  ●─────── │  │        CloudScale Technologies
 │  │        2023 – Present
 │  │        • Architected microservices
 │  │        • Led team of 5 engineers

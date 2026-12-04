@@ -151,7 +151,7 @@ export const Contact: React.FC = () => {
             </div>
             <div>
               <p className="text-dark-400 text-sm mb-1">Location</p>
-              <p className="text-white font-mono text-sm">San Francisco, CA</p>
+              <p className="text-white font-mono text-sm">Abuja, NG</p>
             </div>
           </motion.div>
         </motion.div>
@@ -279,11 +279,10 @@ export const Contact: React.FC = () => {
                   submitStatus === 'success' || submitStatus === 'error' ? 1 : 0,
               }}
               transition={{ duration: 0.3 }}
-              className={`text-sm font-semibold text-center py-2 rounded-lg ${
-                submitStatus === 'success'
+              className={`text-sm font-semibold text-center py-2 rounded-lg ${submitStatus === 'success'
                   ? 'text-cyan-glow bg-cyan-glow/10'
                   : 'text-red-400 bg-red-400/10'
-              }`}
+                }`}
             >
               {submitStatus === 'success'
                 ? "Thanks for reaching out! I'll get back to you soon."

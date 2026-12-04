@@ -19,33 +19,33 @@ export const Testimonials: React.FC = () => {
     {
       quote:
         'Joseph transformed our entire web infrastructure. His expertise in cloud deployment and microservices saved us months of development time and reduced our infrastructure costs by 40%.',
-      author: 'Sarah Chen',
-      title: 'CTO',
-      company: 'CloudScale Technologies',
+      author: 'Abraham G',
+      title: 'CEO',
+      company: 'Arete Cloud Pixel',
       rating: 5,
     },
     {
       quote:
         'Working with Joseph on our React application was a game-changer. His attention to detail, performance optimization, and code quality are exceptional. Highly recommend.',
-      author: 'Michael Rodriguez',
+      author: 'Sunday Okoko',
       title: 'Product Manager',
-      company: 'DigitalForge Studios',
+      company: 'Arete Cloud Pixel',
       rating: 5,
     },
     {
       quote:
         'The mobile app Joseph built for us exceeded all expectations. It went from concept to App Store in record time, and user feedback has been overwhelmingly positive.',
-      author: 'Emma Thompson',
-      title: 'Founder',
-      company: 'NexaLearn Inc',
+      author: 'Awa Paul',
+      title: 'CEO',
+      company: 'Paurma Fashion',
       rating: 5,
     },
     {
       quote:
         'Joseph is not just a developer—he\'s a strategic thinker who understands business needs. His solutions are elegant, scalable, and delivered on time.',
-      author: 'David Kim',
-      title: 'VP Engineering',
-      company: 'StartupXYZ',
+      author: 'Barka Paul',
+      title: 'Engineering',
+      company: 'Mamza Group',
       rating: 5,
     },
   ];
