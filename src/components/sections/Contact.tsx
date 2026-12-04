@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Send, Github, Linkedin, Mail } from 'lucide-react';
+import { Send, Github, Linkedin, X, Mail } from 'lucide-react';
 
 export const Contact: React.FC = () => {
   const [formState, setFormState] = useState({
@@ -52,7 +52,7 @@ export const Contact: React.FC = () => {
   const socialLinks = [
     { icon: Github, href: 'https://github.com/ClevaHand', label: 'GitHub', color: 'hover:text-white' },
     { icon: Linkedin, href: 'www.linkedin.com/in/joseph-otokpa', label: 'LinkedIn', color: 'hover:text-blue-400' },
-    { icon: Twitter, href: 'https://x.com/joseph_fri13046', label: 'Twitter', color: 'hover:text-blue-300' },
+    { icon: X, href: 'https://x.com/joseph_fri13046', label: 'X', color: 'hover:text-white' },
     { icon: Mail, href: 'mailto:iamstonz@gmail.com', label: 'Email', color: 'hover:text-cyan-glow' },
   ];
 
